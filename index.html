@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Javascript 1</title>
+		<style>
+			body {
+				font-family: Arial, Helvetica, sans-serif;
+			}
+
+			h1 {
+				font-size: 3rem;
+				margin-bottom: 24px;
+			}
+
+			label,
+			input,
+			button,
+			select,
+			td,
+			legend {
+				font-size: 1rem;
+			}
+
+			#txtNum {
+				width: 220px;
+			}
+
+        #tblNumbers td {
+            padding: 4px 8px;
+        }
+
+			.summary-label {
+				font-weight: bold;
+				padding-top: 10px;
+			}
+
+			.summary-value {
+				padding-top: 10px;
+				text-decoration: underline;
+			}
+
+			.controls {
+				margin-top: 10px;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Javascript Web Output #1</h1>
+		<table>
+			<tr>
+				<td>
+					<label for="txtNum">Insert any Positive Numbers:</label>
+				</td>
+				<td>
+					<input type="text" id="txtNum" />
+				</td>
+			</tr>
+			<tr>
+				<td colspan="2">
+					<button id="btn1">Insert</button>
+					<button id="btn2">Clear Entry</button>
+				</td>
+			</tr>
+		</table>
+
+		<br />
+
+		<fieldset>
+			<legend>Inserted Numbers</legend>
+			<table id="tblNumbers"></table>
+		</fieldset>
+
+		<div class="controls">
+			<button id="btn3">Clear Items</button>
+			<button id="btn4" style="display: none">Get Total</button>
+			<button id="btn5" style="display: none">
+				Identify Highest and Lowest Number
+			</button>
+			<label for="sortSelect" id="sortLabel" style="display: none"
+				>Sort by:</label
+			>
+			<select id="sortSelect" style="display: none">
+				<option value="ascending">Ascending</option>
+				<option value="descending">Descending</option>
+			</select>
+		</div>
+
+		<script src="main.js"></script>
+	</body>
+</html>
